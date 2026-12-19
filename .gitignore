@@ -15,3 +15,4 @@ venv/
 
 # Large processed outputs (regenerate from scripts)
 data/processed/*.parquet
+__pycache__/

@@ -1,0 +1,41 @@
+amfi_code,scheme_name,fund_house,sub_category,plan,max_drawdown_pct,peak_date,trough_date,recovery_date,days_peak_to_trough,recovered
+119551,SBI Bluechip Fund - Regular Plan - Growth,SBI Mutual Fund,Large Cap,Regular,-15.0124,2023-08-24,2024-02-05,2025-01-08,117,True
+119552,SBI Bluechip Fund - Direct Plan - Growth,SBI Mutual Fund,Large Cap,Direct,-11.8035,2024-05-21,2024-09-02,2025-02-11,74,True
+119598,SBI Small Cap Fund - Regular Plan - Growth,SBI Mutual Fund,Small Cap,Regular,-28.706,2024-08-28,2025-05-14,2025-09-29,185,True
+119599,SBI Small Cap Fund - Direct Plan - Growth,SBI Mutual Fund,Small Cap,Direct,-52.5742,2023-01-17,2025-10-28,,725,False
+119120,SBI Magnum Gilt Fund - Regular Plan - Growth,SBI Mutual Fund,Gilt,Regular,-4.3287,2024-09-16,2025-04-01,2025-08-22,141,True
+100016,HDFC Top 100 Fund - Regular Plan - Growth,HDFC Mutual Fund,Large Cap,Regular,-24.7344,2022-03-30,2022-09-15,2023-03-14,121,True
+125497,HDFC Top 100 Fund - Direct Plan - Growth,HDFC Mutual Fund,Large Cap,Direct,-15.2,2023-12-22,2025-01-01,2025-04-16,268,True
+100033,HDFC Mid-Cap Opportunities Fund - Regular - Growth,HDFC Mutual Fund,Mid Cap,Regular,-16.2172,2022-03-11,2022-05-12,2022-07-27,44,True
+125498,HDFC Mid-Cap Opportunities Fund - Direct - Growth,HDFC Mutual Fund,Mid Cap,Direct,-21.1173,2025-04-04,2025-09-12,2026-02-18,115,True
+100025,HDFC Short Term Debt Fund - Regular - Growth,HDFC Mutual Fund,Short Duration,Regular,-4.3083,2023-05-23,2023-07-28,2024-01-30,48,True
+120503,ICICI Pru Bluechip Fund - Regular - Growth,ICICI Prudential MF,Large Cap,Regular,-13.8979,2023-09-19,2023-11-09,2024-03-11,37,True
+120504,ICICI Pru Bluechip Fund - Direct - Growth,ICICI Prudential MF,Large Cap,Direct,-12.5883,2022-10-04,2023-05-30,2023-07-11,170,True
+120505,ICICI Pru Midcap Fund - Regular - Growth,ICICI Prudential MF,Mid Cap,Regular,-18.1885,2024-10-24,2025-01-23,2025-03-07,65,True
+120506,ICICI Pru Value Discovery Fund - Regular - Growth,ICICI Prudential MF,Value,Regular,-19.8257,2023-03-31,2023-08-14,2024-01-11,96,True
+120507,ICICI Pru Liquid Fund - Regular - Growth,ICICI Prudential MF,Liquid,Regular,-0.0977,2025-10-16,2025-10-20,2025-10-24,2,True
+118632,Nippon India Large Cap Fund - Regular - Growth,Nippon India MF,Large Cap,Regular,-17.4141,2024-01-02,2024-07-19,2025-05-21,143,True
+118633,Nippon India Large Cap Fund - Direct - Growth,Nippon India MF,Large Cap,Direct,-18.6297,2023-10-30,2024-02-29,2024-07-26,88,True
+118634,Nippon India Small Cap Fund - Regular - Growth,Nippon India MF,Small Cap,Regular,-23.3449,2025-04-09,2026-02-20,2026-04-15,227,True
+118635,Nippon India ETF Nifty 50 BeES,Nippon India MF,Index/ETF,Direct,-11.6506,2022-01-03,2022-06-09,2023-01-09,113,True
+118636,Nippon India Gilt Securities Fund - Regular - Growth,Nippon India MF,Gilt,Regular,-8.3164,2023-02-09,2024-02-09,2024-11-01,261,True
+120841,Kotak Bluechip Fund - Regular - Growth,Kotak Mahindra MF,Large Cap,Regular,-17.5736,2024-01-09,2025-02-14,2025-12-04,288,True
+120842,Kotak Emerging Equity Fund - Regular - Growth,Kotak Mahindra MF,Mid Cap,Regular,-24.0035,2023-11-09,2024-10-17,2025-10-14,245,True
+120843,Kotak Flexicap Fund - Regular - Growth,Kotak Mahindra MF,Flexi Cap,Regular,-12.974,2022-03-07,2022-04-13,2022-09-22,27,True
+120844,Kotak Liquid Fund - Regular - Growth,Kotak Mahindra MF,Liquid,Regular,-0.1163,2024-04-12,2024-04-30,2024-05-03,12,True
+119092,Axis Bluechip Fund - Regular - Growth,Axis Mutual Fund,Large Cap,Regular,-14.4016,2023-10-12,2025-02-07,2025-12-31,346,True
+119093,Axis Bluechip Fund - Direct - Growth,Axis Mutual Fund,Large Cap,Direct,-21.7514,2022-02-24,2023-05-22,2023-12-26,322,True
+119094,Axis Midcap Fund - Regular - Growth,Axis Mutual Fund,Mid Cap,Regular,-20.9609,2022-04-14,2022-08-11,2023-01-17,85,True
+119095,Axis Small Cap Fund - Regular - Growth,Axis Mutual Fund,Small Cap,Regular,-51.6778,2025-05-22,2026-05-11,,252,False
+101206,ABSL Frontline Equity Fund - Regular - Growth,Aditya Birla Sun Life MF,Large Cap,Regular,-11.2916,2023-04-24,2023-07-05,2023-09-28,52,True
+101207,ABSL Small Cap Fund - Regular - Growth,Aditya Birla Sun Life MF,Small Cap,Regular,-35.4469,2024-11-21,2026-05-11,,382,False
+101208,ABSL Liquid Fund - Regular - Growth,Aditya Birla Sun Life MF,Liquid,Regular,-0.1622,2023-09-05,2023-09-12,2023-09-22,5,True
+102885,UTI Nifty 50 Index Fund - Regular - Growth,UTI Mutual Fund,Index,Regular,-10.8599,2022-02-03,2022-03-29,2022-05-23,38,True
+102886,UTI Mid Cap Fund - Regular - Growth,UTI Mutual Fund,Mid Cap,Regular,-28.0011,2025-01-07,2026-04-27,,339,False
+102887,UTI Flexi Cap Fund - Regular - Growth,UTI Mutual Fund,Flexi Cap,Regular,-21.5398,2022-01-03,2022-07-04,2023-03-16,130,True
+148567,Mirae Asset Large Cap Fund - Regular - Growth,Mirae Asset MF,Large Cap,Regular,-11.2657,2023-07-11,2023-10-20,2024-02-21,73,True
+148568,Mirae Asset Emerging Bluechip Fund - Regular - Growth,Mirae Asset MF,Large & Mid Cap,Regular,-15.2726,2023-09-05,2024-01-24,2024-04-25,101,True
+148569,Mirae Asset Tax Saver Fund - Regular - Growth,Mirae Asset MF,ELSS,Regular,-16.3967,2023-08-10,2023-10-20,2024-04-10,51,True
+149322,DSP Top 100 Equity Fund - Regular - Growth,DSP Mutual Fund,Large Cap,Regular,-14.8446,2022-01-03,2022-02-04,2022-05-17,24,True
+149323,DSP Midcap Fund - Regular - Growth,DSP Mutual Fund,Mid Cap,Regular,-17.2481,2022-06-06,2022-10-24,2022-12-20,100,True
+149324,DSP Small Cap Fund - Regular - Growth,DSP Mutual Fund,Small Cap,Regular,-31.1719,2024-05-03,2025-01-03,2025-06-13,175,True
