@@ -12,7 +12,7 @@ What it does
      (and cross-checks the other datasets that carry amfi_code)
   6. Writes reports/data_quality_summary.md
 
-Run:  python data_ingestion.py
+Run:  python scripts/data_ingestion.py
 """
 
 from __future__ import annotations
@@ -23,7 +23,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 RAW_DIR = ROOT / "data" / "raw"
 REPORT_PATH = ROOT / "reports" / "data_quality_summary.md"
 
@@ -109,7 +109,7 @@ def find_anomalies(name: str, df: pd.DataFrame, date_cols: list[str], keys: list
             if n_bad:
                 notes.append(f"`{col}` has {n_bad:,} values <= 0")
 
-    for col in df.select_dtypes("object").columns:
+    for col in df.select_dtypes(include=["object", "string"]).columns:
         stripped = df[col].dropna().astype(str)
         n_ws = int((stripped != stripped.str.strip()).sum())
         if n_ws:

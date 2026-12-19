@@ -16,7 +16,7 @@ Important: scheme codes in the brief vs mfapi.in
   fund we expected, also fetches the correct current code for each fund into
   data/raw/live_nav/corrected/, and writes reports/live_nav_code_check.md.
 
-Run:  python live_nav_fetch.py
+Run:  python scripts/live_nav_fetch.py
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "data" / "raw" / "live_nav"
 CORRECTED_DIR = OUT_DIR / "corrected"
 REPORT_PATH = ROOT / "reports" / "live_nav_code_check.md"
